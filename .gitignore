@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor swap files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Local script output (people often save reports while inspecting)
+checkup-*.txt
+checkup-*.log
+report.txt
+
+# Tooling caches
+.claude/
